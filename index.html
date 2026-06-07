@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gmail Page</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+.box {
+    background: #fff;
+    width: 100%;
+    max-width: 750px;
+    padding: 48px 40px 36px;
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+}
+
+
+.main {
+    display: flex;
+    gap: 60px;
+}
+
+.left {
+    flex: 0 0 240px;
+}
+
+.right {
+    flex: 1;
+}
+
+.logo {
+    width: 75px;
+    margin-bottom: 16px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #202124;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #202124;
+    margin-top: 28px;
+}
+
+/* Input with floating label - sirf CSS se */
+.input {
+    position: relative;
+    margin-bottom: 12px;
+    
+}
+ input {
+    width: 90%;
+    height: 45px;
+    padding: 0 15px;
+    font-size: 16px;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    outline: none;
+}
+input input:focus {
+    border: 2px solid #1a73e8;
+    padding: 0 14px;
+}
+input label{
+    position: absolute;
+    left: 15px;
+    top: 18px;
+    color: #80868b;
+    font-size: 16px;
+    background: #fff;
+    padding: 0 4px;
+    
+    
+}
+
+
+.forgot {
+    color: #1a73e8;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    margin: 8px 0 28px;
+}
+
+.info {
+    font-size: 14px;
+    color: #5f6368;
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+.info a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.create {
+    color: #1a73e8;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.next {
+    background: #1a73e8;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Footer - laptop only */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    font-size: 12px;
+    color: #5f6368;
+}
+.footer select {
+    border: none;
+    background: transparent;
+    color: #5f6368;
+}
+.footer a {
+    color: #5f6368;
+    text-decoration: none;
+    margin-left: 24px;
+}
+
+/* ===== MOBILE VIEW - 650px se kam ===== */
+@media (max-width: 650px) {
+    body {
+        background: #fff;
+        padding: 0;
+        align-items: flex-start;
+    }
+    
+    /* Mobile: border wala full screen box */
+    .box {
+        border: 1px solid #dadce0;
+        border-radius: 0;
+        max-width: 100%;
+        min-height: 100vh;
+        padding: 24px 24px 100px;
+        position: relative;
+    }
+    
+    /* Stack: upar neeche */
+    .main {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    /* Input chota */
+    .input-box input {
+        height: 52px;
+    }
+    
+    /* Next button neeche fix */
+    .actions {
+        position: absolute;
+        bottom: 24px;
+        left: 24px;
+        right: 24px;
+    }
+    .next {
+        border-radius: 20px;
+    }
+    
+    /* Footer hide on mobile */
+    .footer {
+        display: none;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="box">
+        <div class="main">
+            <!-- Left: Laptop pe left, Mobile pe upar -->
+            <div class="left">
+                <img class="logo" src="https://thf.bing.com/th/id/OIP.88Q8RMyq2SW7_J-j5-9B2QHaHa?w=187&h=187&c=7&r=0&o=7&cb=thfc1falcon2&dpr=1.3&pid=1.7&rm=3" alt="Google">
+                <h1>Sign in</h1>
+                <p class="subtitle">Use your Google Account</p>
+            </div>
+            
+            <!-- Right: Laptop pe right, Mobile pe neeche -->
+            <div class="right">
+                <div class="input-box">
+                    <input type="text" id="email" placeholder=" Email or phone">
+                    
+                </div>
+                
+                <a href="#" class="forgot">Forgot email?</a>
+                
+                <div class="info">
+                    Not your computer? Use Guest mode to sign in privately.<br>
+                    <a href="#">Learn more about using Guest mode</a>
+                </div>
+                
+                <div class="actions">
+                    <a href="#" class="create">Create account</a>
+                    <button class="next">Next</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <select>
+                <option>English (United States)</option>
+            </select>
+            <div>
+                <a href="#">Help</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
